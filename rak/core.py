@@ -1,7 +1,5 @@
-# ============ CORE ============
 import utils
 
-# dict -> dict -> list : collection bersarang
 DEFAULT_RAK = {
     "A1": {"kapasitas": 3, "isi": []},
     "A2": {"kapasitas": 3, "isi": []},

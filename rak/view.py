@@ -1,4 +1,3 @@
-# ============ VIEW ============
 import utils
 from rak import core
 
