@@ -1,4 +1,3 @@
-# ============ VIEW ============
 import utils
 
 def tampilkan_detail_paket(paket):

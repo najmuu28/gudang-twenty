@@ -1,10 +1,7 @@
-# ============ CORE ============
 import utils
 
-# Tuple: daftar status yang tetap
 DAFTAR_STATUS = ("Diterima", "Disimpan", "Dalam Pengiriman", "Selesai")
 
-# Dictionary berisi tuple: aturan perpindahan status yang diizinkan
 ALUR_STATUS = {
     "Diterima": ("Disimpan", "Dalam Pengiriman"),
     "Disimpan": ("Dalam Pengiriman",),
