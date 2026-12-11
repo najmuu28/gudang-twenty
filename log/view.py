@@ -1,4 +1,3 @@
-# ============ VIEW ============
 import utils
 from log import core
 

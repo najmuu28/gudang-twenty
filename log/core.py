@@ -1,4 +1,3 @@
-# ============ CORE ============
 import utils
 
 def get_semua():
